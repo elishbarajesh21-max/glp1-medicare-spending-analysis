@@ -1,0 +1,30 @@
+GLP-1 Medicare Part D Spending — Summary Report
+==================================================
+
+Total market spending by year:
+  2020: $7.02B
+  2021: $9.95B
+  2022: $13.91B
+  2023: $22.21B
+  2024: $27.47B
+
+2020-2024 CAGR: 40.6%
+
+Top drugs by 2024 spending:
+  Ozempic: $12.97B
+  Mounjaro: $6.34B
+  Trulicity: $5.45B
+  Rybelsus: $1.89B
+  Wegovy: $0.30B
+
+Spending by drug class (2024):
+  Semaglutide: $15.16B
+  Tirzepatide: $6.34B
+  Dulaglutide: $5.45B
+  Liraglutide: $0.28B
+  Exenatide: $0.23B
+
+Spending by manufacturer (2024):
+  Novo Nordisk: $15.44B
+  Eli Lilly: $11.79B
+  AstraZeneca: $0.23B
